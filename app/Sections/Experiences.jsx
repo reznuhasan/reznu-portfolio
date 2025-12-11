@@ -1,5 +1,6 @@
 import React from 'react'
 import Faceseek from '../assets/faceseek.png'
+
 import kodezenIcon from '../assets/kodezen.png'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card.jsx'
 import { Badge } from '@/components/ui/badge.jsx'
@@ -7,7 +8,7 @@ import Image from 'next/image'
 
 const Experiences = () => {
     const experiences = [
-         {
+        {
             icon: kodezenIcon,
             title: 'React Developer - Kodezen',
             type: '(Full-Time)',
@@ -31,8 +32,21 @@ const Experiences = () => {
                 'Implementing real-time portrait enhancement and AI-powered transformations for high-quality outputs.',
                 'Optimizing system performance to handle large-scale image processing with speed and accuracy.'
             ]
-        }
-       
+        },
+        {
+            icon: "/assets/logoNew.png",
+            title: 'Software Engineer - Hikmah Digital Lab',
+            type: '(Part Time)',
+            period: 'August 2025 - Now',
+            description: [
+                'Developing scalable web applications using Next.js and Golang with a focus on performance and maintainability.',
+                'Designing and implementing RESTful APIs and microservices for efficient backend processing.',
+                'Integrating frontend and backend systems to deliver seamless user experiences and dynamic features.',
+                'Optimizing application performance, implementing best practices, and ensuring code quality through testing and reviews.',
+                'Collaborating with cross-functional teams to plan, develop, and deploy high-quality software solutions.'
+            ]
+        },
+
     ]
     return (
         <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
